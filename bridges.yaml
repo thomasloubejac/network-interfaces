@@ -1,0 +1,20 @@
+---
+bridges:
+  - name: "vmbr10"
+    address: "10.0.10.1/24"
+    node_name: "home"
+    autostart: true
+    comment: "front-2"
+    mtu: 9000
+  - name: "vmbr11"
+    address: "10.0.11.1/24"
+    node_name: "home"
+    autostart: true
+    comment: "back-2"
+    mtu: 9000
+  - name: "vmbr12"
+    address: "10.0.12.1/24"
+    node_name: "home"
+    autostart: true
+    comment: "mgmt-2"
+    mtu: 9000
